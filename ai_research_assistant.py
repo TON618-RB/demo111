@@ -178,7 +178,7 @@ def generate_answer(messages):
         model="gemini-2.5-flash-lite",
         messages=messages,
         temperature=0,
-        max_tokens=400
+        max_tokens=4000
     )
     return response.choices[0].message.content
 
